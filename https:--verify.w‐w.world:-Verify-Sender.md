@@ -1,13 +1,13 @@
 # Sender Verification: verify.w-w.world
-
+![Image Alt Text verify.w-w.world with a lock icon within a shield](https://verify.w-w.world/Sender%20Verification%20verify%20w-w%20world%20f62cd398d9474997bf1eec73bf551991/verif-banner-transparent.png)
 <aside>
-📧 [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f185527364db1984a994c47bef04a?pvs=21) supports both S/MIME and PGP signed and encrypted emails
+📧 [wiley@w-w.world](mailto:wiley@w-w.world) supports both S/MIME and PGP signed and encrypted emails
 
 </aside>
 
 ## 💬 iMessage
 
-Email: [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f185527364db1984a994c47bef04a?pvs=21)
+Email: [wiley@w-w.world](mailto:wiley@w-w.world)
 
 Key:
 
@@ -18,7 +18,7 @@ Key:
 
 ## 🔒 S/MIME
 
-Email: [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f185527364db1984a994c47bef04a?pvs=21)
+Email: [wiley@w-w.world](mailto:wiley@w-w.world)
 
 **Issuer:** Actalis Client Authentication CA G3
 
@@ -30,7 +30,7 @@ Email: [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f18552
 
 ## 🔒 PGP
 
-**Email:** [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f185527364db1984a994c47bef04a?pvs=21)
+**Email:** [wiley@w-w.world](mailto:wiley@w-w.world)
 
 **PGP Fingerprint:** 1FFA ED19 5031 3B69 8D67  9423 CCEC 01B5 C187 A166
 
@@ -48,7 +48,7 @@ Email: [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f18552
 
 **************S/MIME:**************
 
-**Email:** [wiley@w-w.world](https://www.notion.so/OpenPGP-wiley-w-w-world-dc2f185527364db1984a994c47bef04a?pvs=21)
+**Email:** [wiley@w-w.world](mailto:wiley@w-w.world)
 
 **************************Expiration:************************** *09/04/2023*
 
