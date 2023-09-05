@@ -1,4 +1,4 @@
-# Sender Verification: verify.w-w.world
+# Sender Verification: [verify.w-w.world](https://verify.w-w.world)
 ![Image Alt Text verify.w-w.world with a lock icon within a shield](https://verify.w-w.world/Sender%20Verification%20verify%20w-w%20world%20f62cd398d9474997bf1eec73bf551991/verif-banner-transparent.png)
 <aside>
 📧 [wiley@w-w.world](mailto:wiley@w-w.world) supports both S/MIME and PGP signed and encrypted emails
