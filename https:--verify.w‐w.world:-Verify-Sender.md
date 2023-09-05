@@ -42,7 +42,7 @@ Email: [wiley@w-w.world](mailto:wiley@w-w.world)
 ## 🔑 Previous Key Fingerprints
 
 <aside>
-🚧 These fingerprints should only be used to verify previously recieved files and emails, new file uploads and emails will ***ALWAYS*** use a current certificate.
+🚧 These fingerprints should only be used to verify previously received files and emails, new file uploads and emails will ***ALWAYS*** use a current certificate.
 
 </aside>
 
